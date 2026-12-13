@@ -1,0 +1,166 @@
+@import "tailwindcss" source(none);
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/space-grotesk";
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 10px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
+  --color-gold: var(--gold);
+
+  --shadow-glow: 0 18px 50px -14px rgba(168, 85, 247, 0.55);
+  --shadow-magenta: 0 20px 60px -15px rgba(236, 72, 153, 0.45);
+  --shadow-card: 0 14px 40px -18px rgba(4, 2, 10, 0.85);
+}
+
+/* Vexa Play — Cyber-Violet & Electric Magenta Luxury Cinema Dark Mode */
+:root {
+  --radius: 1rem;
+
+  --background: #0b0714;
+  --foreground: #faf5ff;
+
+  --card: #150e24;
+  --card-foreground: #faf5ff;
+
+  --popover: #140c22;
+  --popover-foreground: #faf5ff;
+
+  /* Primary: Electric Violet */
+  --primary: #a855f7;
+  --primary-foreground: #faf5ff;
+
+  /* Secondary: Velvet Indigo */
+  --secondary: #1e1433;
+  --secondary-foreground: #faf5ff;
+
+  --muted: #1b122e;
+  --muted-foreground: #b8a8cf;
+
+  /* Accent: Vibrant Magenta */
+  --accent: #ec4899;
+  --accent-foreground: #faf5ff;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #faf5ff;
+
+  --border: rgba(168, 85, 247, 0.25);
+  --input: rgba(168, 85, 247, 0.28);
+  --ring: rgba(168, 85, 247, 0.65);
+
+  --whatsapp: #22c55e;
+  --whatsapp-foreground: #052010;
+  --gold: #f5b942;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+    background-color: #0b0714;
+  }
+  body {
+    background-color: #0b0714;
+    background-image:
+      radial-gradient(ellipse 75% 45% at 50% -10%, rgba(168, 85, 247, 0.16), transparent 60%),
+      radial-gradient(ellipse 50% 35% at 90% 25%, rgba(236, 72, 153, 0.08), transparent 65%);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+  ::selection {
+    background: rgba(168, 85, 247, 0.45);
+    color: #faf5ff;
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  max-width: 80rem;
+}
+
+@utility vexa-card {
+  background: linear-gradient(160deg, rgba(25, 16, 44, 0.92) 0%, rgba(18, 11, 31, 0.96) 100%);
+  backdrop-filter: blur(18px) saturate(150%);
+  border: 1px solid rgba(168, 85, 247, 0.25);
+  box-shadow: 0 16px 42px -20px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(250, 245, 255, 0.05);
+}
+
+@utility vexa-card-halo {
+  background: linear-gradient(155deg, rgba(168, 85, 247, 0.22) 0%, rgba(21, 14, 36, 0.98) 42%, rgba(236, 72, 153, 0.14) 100%);
+  border: 1px solid rgba(236, 72, 153, 0.48);
+  box-shadow:
+    0 0 0 1px rgba(168, 85, 247, 0.3),
+    0 24px 64px -18px rgba(168, 85, 247, 0.48),
+    0 12px 40px -16px rgba(236, 72, 153, 0.35);
+}
+
+@utility vexa-gradient-text {
+  background: linear-gradient(115deg, #c084fc 0%, #a855f7 45%, #ec4899 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility vexa-gradient-btn {
+  background: linear-gradient(110deg, #a855f7 0%, #c026d3 52%, #ec4899 100%);
+  color: #faf5ff;
+  box-shadow: 0 12px 32px -10px rgba(168, 85, 247, 0.65);
+}
+
+@utility glass-card {
+  background: linear-gradient(160deg, rgba(25, 16, 44, 0.86) 0%, rgba(18, 11, 31, 0.92) 100%);
+  backdrop-filter: blur(18px) saturate(150%);
+  border: 1px solid rgba(168, 85, 247, 0.25);
+}
+
+@utility gradient-text {
+  background: linear-gradient(115deg, #c084fc 0%, #a855f7 45%, #ec4899 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

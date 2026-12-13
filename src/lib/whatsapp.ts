@@ -1,0 +1,13 @@
+/**
+ * Monta o link oficial do WhatsApp do Vexa Play com sufixo dinâmico da palavra-chave.
+ */
+export const WHATSAPP_PHONE = "5562982658713";
+export const WHATSAPP_DISPLAY = "+55 62 98265-8713";
+
+export const CHECKOUT_URL =
+  "https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=kegino&site=vexaplay";
+
+export function whatsappUrl(keyword: string = "Vexa Play"): string {
+  const message = `Olá, Gostaria de falar sobre o ${keyword}`;
+  return `https://api.whatsapp.com/send?phone=${WHATSAPP_PHONE}&text=${encodeURIComponent(message)}`;
+}

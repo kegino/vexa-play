@@ -1,0 +1,43 @@
+# Vexa Play
+
+> Vexa Play: streaming 4K HDR moderno sem travamentos com mais de 35.000 canais ao vivo, filmes, séries e futebol. Ativação rápida em Smart TV, TV Box e celular com teste grátis pelo WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://vexaplay.site/
+- **Marca / Serviço:** Vexa Play
+- **Título principal:** Vexa Play — Streaming 4K moderno com 35.000+ canais, filmes e séries
+- **País / Idioma:** Brasil (pt-BR)
+- **Catálogo:** 35.000+ canais ao vivo, filmes em lançamento, séries completas, futebol, esportes, desenhos e categoria Adulto (+18) com senha
+- **Qualidade e codecs:** 4K HDR, Full HD, HD, SD e H265 (HEVC)
+- **Protocolos compatíveis:** M3U, MAG, HLS, MPEGTS e RTMP
+- **Internet recomendada:** 10 Mbps (HD), 15 Mbps (Full HD), 30+ Mbps (4K HDR H265)
+- **Avaliação de clientes:** 4,9/5 com mais de 6.500 clientes assistindo
+- **Atendimento oficial:** WhatsApp +55 62 98265-8713
+
+## Planos e Preços (BRL)
+- **Vexa Play Mensal (1 mês):** R$35
+- **Vexa Play Trimestral (3 meses):** R$90
+- **Vexa Play Semestral (6 meses):** R$170
+- **Vexa Play Anual (12 meses):** R$280
+
+## Páginas Principais
+- [Página Inicial](https://vexaplay.site/)
+- [Planos Vexa Play](https://vexaplay.site/planos)
+- [Benefícios](https://vexaplay.site/beneficios)
+- [Como Funciona](https://vexaplay.site/como-funciona)
+- [Teste Grátis](https://vexaplay.site/teste)
+- [Perguntas Frequentes (FAQ)](https://vexaplay.site/faq)
+- [Blog Vexa Play](https://vexaplay.site/blog)
+- [Contato](https://vexaplay.site/contato)
+- [Política de Privacidade](https://vexaplay.site/politica-de-privacidade)
+- [Termos de Uso](https://vexaplay.site/termos-de-uso)
+
+## Guias e Artigos do Blog
+- [Vexa Play: guia completo para baixar, configurar e ativar seu acesso](https://vexaplay.site/blog/vexa-play-como-instalar-configurar-e-ativar)
+- [Como rodar o Vexa Play na Smart TV Samsung, LG e Android TV em 4K](https://vexaplay.site/blog/vexa-play-smart-tv-samsung-lg-e-android)
+- [Vexa Play no TV Box, Fire Stick e celular: instalação passo a passo](https://vexaplay.site/blog/vexa-play-tv-box-fire-stick-celular)
+- [Como otimizar sua internet e player para usar o Vexa Play sem travar](https://vexaplay.site/blog/vexa-play-sem-travar-dicas-h265-wifi-5ghz)
+- [Filmes, séries e futebol no Vexa Play: tudo o que acompanha a assinatura](https://vexaplay.site/blog/vexa-play-filmes-series-futebol-ao-vivo)
+
+## Contexto Completo
+- [Versão estendida](https://vexaplay.site/llms-full.txt)

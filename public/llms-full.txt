@@ -1,0 +1,52 @@
+# Vexa Play — Documentação Completa de Contexto
+
+> Vexa Play: streaming 4K HDR moderno sem travamentos com mais de 35.000 canais ao vivo, filmes, séries e futebol. Ativação rápida em Smart TV, TV Box e celular com teste grátis pelo WhatsApp.
+
+## Identidade e Informações Verificáveis
+- **Domínio canônico:** https://vexaplay.site/
+- **Marca:** Vexa Play
+- **Idioma e região:** Português do Brasil (pt-BR), atendimento em todo o Brasil
+- **WhatsApp oficial:** +55 62 98265-8713 (atendimento humano 7 dias por semana)
+- **Link oficial de assinatura:** https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=vexaplay
+- **Prova social:** Avaliação 4,9/5 — Mais de 6.500 clientes assistindo no Vexa Play
+
+## Planos e Condições (BRL)
+Todos os planos dão acesso ao mesmo catálogo completo de 35.000+ canais, filmes, séries, esportes ao vivo, desenhos, categoria Adulto (+18) com PIN, conteúdos dublados e legendados, resoluções 4K/Full HD/HD/SD e suporte humano:
+- **Mensal:** R$35 (1 mês de acesso)
+- **Trimestral:** R$90 (3 meses de acesso — R$30,00/mês)
+- **Semestral:** R$170 (6 meses de acesso — R$28,33/mês)
+- **Anual:** R$280 (12 meses de acesso — R$23,33/mês — Melhor custo-benefício)
+
+## Especificações Técnicas e Compatibilidade
+- **Smart TVs:** Samsung (Tizen), LG (webOS), Android TV, Google TV e Roku
+- **Dispositivos externos e móveis:** TV Box Android, Amazon Fire TV Stick, Apple TV, iPhone e iPad (iOS), smartphones Android, Windows, macOS e receptores MAG
+- **Codecs e protocolos:** H265 (HEVC), H264, M3U, MAG, HLS, MPEGTS e RTMP
+- **Internet recomendada:** 10 Mbps para HD, 15 Mbps para Full HD e 30+ Mbps para 4K HDR (preferência por cabo Ethernet ou Wi-Fi 5 GHz)
+- **Teste grátis:** Disponível sem cartão de crédito mediante solicitação no WhatsApp oficial antes da contratação
+
+## Perguntas Frequentes (Respostas Diretas)
+- **O que é o Vexa Play e o que vem incluso na assinatura?** O Vexa Play é uma plataforma moderna de streaming que entrega mais de 35.000 canais ao vivo, biblioteca sob demanda de filmes e séries atualizados, futebol, esportes, desenhos e conteúdos legendados ou dublados em 4K, Full HD, HD e SD.
+- **Como funciona o teste grátis do Vexa Play?** Você chama nossa equipe no WhatsApp oficial, informa o aparelho que utiliza e recebe um acesso temporário sem custo e sem cartão de crédito para validar a fluidez dos canais e do catálogo VOD antes de assinar.
+- **O Vexa Play funciona em Smart TV, TV Box e celular?** Sim. Compatível com Smart TVs Samsung, LG, Android TV, Google TV, Roku, TV Box Android, Fire Stick, celulares Android, iPhone, iPad, PCs e receptores MAG.
+- **O sinal do Vexa Play trava durante jogos importantes?** Nossa infraestrutura usa compressão H265 (HEVC) e rotas otimizadas para o Brasil, mantendo o sinal fluido mesmo em clássicos e finais quando usado em conexões estáveis.
+- **Quanto tempo leva para ativar depois do pagamento?** A ativação ocorre em poucos minutos após confirmação via Pix, cartão ou boleto no link oficial, com envio das credenciais e tutorial pelo WhatsApp.
+- **A assinatura tem fidelidade ou renovação automática?** Não. Você escolhe o período desejado e decide livremente se quer renovar ao término do ciclo, preservando seus favoritos.
+
+## Páginas Oficiais
+- https://vexaplay.site/
+- https://vexaplay.site/planos
+- https://vexaplay.site/beneficios
+- https://vexaplay.site/como-funciona
+- https://vexaplay.site/teste
+- https://vexaplay.site/faq
+- https://vexaplay.site/blog
+- https://vexaplay.site/contato
+- https://vexaplay.site/politica-de-privacidade
+- https://vexaplay.site/termos-de-uso
+
+## Artigos do Blog Vexa Play
+- https://vexaplay.site/blog/vexa-play-como-instalar-configurar-e-ativar
+- https://vexaplay.site/blog/vexa-play-smart-tv-samsung-lg-e-android
+- https://vexaplay.site/blog/vexa-play-tv-box-fire-stick-celular
+- https://vexaplay.site/blog/vexa-play-sem-travar-dicas-h265-wifi-5ghz
+- https://vexaplay.site/blog/vexa-play-filmes-series-futebol-ao-vivo
