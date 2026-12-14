@@ -20,7 +20,7 @@ export function SiteFooter() {
               height={36}
               loading="lazy"
               decoding="async"
-              className="size-9 rounded-lg drop-shadow-[0_0_12px_rgba(168,85,247,0.5)]"
+              className="size-9 rounded-lg drop-shadow-[0_0_12px_rgba(168,85,247,0.5)] transition-transform duration-200 hover:scale-105"
             />
             <span>
               Vexa <span className="vexa-gradient-text">Play</span>

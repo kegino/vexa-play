@@ -50,7 +50,7 @@ export function SiteHeader() {
               width={36}
               height={36}
               decoding="async"
-              className="size-9 rounded-lg drop-shadow-[0_0_14px_rgba(168,85,247,0.65)]"
+              className="size-9 rounded-lg drop-shadow-[0_0_14px_rgba(168,85,247,0.65)] transition-transform duration-200 hover:scale-105"
             />
             <span className="flex items-center gap-1">
               <span>Vexa</span>
